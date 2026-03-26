@@ -1,0 +1,12 @@
+{
+  "name": "stargate-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for Stargate rollespill",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.0.0"
+  }
+}
